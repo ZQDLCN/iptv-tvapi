@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2027-01-01 10:20:58,http://iptvapi.zqdl.org/migu.php
+2027-01-02 01:51:42,http://iptvapi.zqdl.org/migu.php
 
 📺央视频道,#genre#
 CCTV-1,http://iptvapi.zqdl.org/migu.php
